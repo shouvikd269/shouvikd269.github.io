@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101d31">
+<title>Shouvik Das | Professional Portfolio</title>
+<meta name="claude:search" content="A one-page professional portfolio and online resume for Shouvik Das. Readers can browse selected projects, skills and career history, and get in touch by email. Clean navy and white layout.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap">
+<style>
+:root{--ink:#142238;--muted:#65758b;--navy:#101d31;--navy2:#172b47;--blue:#4169e1;--teal:#27b6a5;--paper:#f5f7fb;--line:#e3e8f0;--white:#fff;--gold:#e8b45d;--radius:18px;--shadow:0 18px 55px rgba(17,34,56,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}button{font:inherit}
+.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;width:680px;height:680px;border-radius:50%;right:-190px;top:-390px;background:radial-gradient(circle,rgba(39,182,165,.24),transparent 68%)}
+header:after{content:"";position:absolute;width:500px;height:500px;border-radius:50%;left:-300px;bottom:-370px;border:1px solid rgba(255,255,255,.12)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{font-weight:850;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--teal)}
+.navlinks{display:flex;gap:25px}.navlinks a{font-size:12px;text-decoration:none;color:#c8d4e2;font-weight:700}.navlinks a:hover{color:white}
+.hero{position:relative;z-index:1;padding:76px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.17em;font-weight:850;color:#75d6cb}
+h1{font-size:clamp(42px,6vw,70px);letter-spacing:-.065em;line-height:1.02;margin:16px 0 20px;max-width:750px}
+.lead{font-size:18px;line-height:1.65;color:#d1dce9;max-width:690px;margin:0}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:12px 18px;border-radius:10px;font-size:13px;font-weight:800;transition:.2s}
+.btn.primary{background:var(--teal);color:#082b31}.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 25px #27b6a544}
+.btn.ghost{border:1px solid #53647b;color:#fff}.btn.ghost:hover{background:#ffffff12}
+.hero-panel{border:1px solid #ffffff20;background:linear-gradient(145deg,#ffffff12,#ffffff06);padding:24px;border-radius:22px;backdrop-filter:blur(8px)}
+.hero-panel .big{font-size:48px;font-weight:900;letter-spacing:-.06em;color:#fff;line-height:1}.hero-panel p{color:#c4d2e1;font-size:13px;margin:8px 0 20px}
+.hero-stat{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-top:1px solid #ffffff20;font-size:12px;color:#d8e2ed}.hero-stat b{color:white}
+main{padding:0 0 70px}
+.proof-strip{margin-top:-30px;position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.proof{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:15px;padding:18px}
+.proof strong{display:block;font-size:28px;letter-spacing:-.05em;color:var(--navy);line-height:1.1}.proof span{font-size:11px;color:var(--muted);font-weight:700}
+section{padding-top:76px;scroll-margin-top:20px}
+.section-kicker{color:var(--blue);font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:900}
+h2{font-size:clamp(29px,4vw,42px);line-height:1.12;letter-spacing:-.05em;margin:8px 0 13px;color:var(--navy)}
+.section-intro{max-width:760px;color:var(--muted);margin:0 0 26px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 10px;font-size:18px;color:var(--navy);letter-spacing:-.025em}
+.panel p{margin:0;color:var(--muted);font-size:13px}
+.principles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.principle{padding:17px;border-radius:14px;background:#eaf0fa}
+.principle .num{font-size:11px;font-weight:900;color:var(--blue);letter-spacing:.1em}
+.principle b{display:block;color:var(--navy);margin:5px 0;font-size:14px}
+.principle p{font-size:12px;color:#63748a;margin:0}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.project-top{padding:22px 23px 20px;background:linear-gradient(120deg,#142943,#203e5e);color:#fff;position:relative}
+.project-top .index{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#86d8ce;font-weight:900}
+.project-top h3{font-size:22px;letter-spacing:-.04em;margin:8px 0 6px;line-height:1.2}
+.project-top p{color:#c8d7e5;font-size:12px;margin:0;max-width:500px}
+.project-body{padding:22px 23px}
+.project-body h4{margin:16px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#4b5e75}
+.project-body ul{padding-left:18px;margin:6px 0;color:#53647a;font-size:13px}
+.project-body li{margin:5px 0}
+.metric-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+.metric-chip{background:#eef4ff;border:1px solid #dce7fa;border-radius:11px;padding:10px 12px;min-width:105px}
+.metric-chip b{display:block;color:#1d4c9c;font-size:19px;letter-spacing:-.04em;line-height:1.2}
+.metric-chip span{font-size:10px;color:#61738c;font-weight:750}
+.metric-chip.projected{background:#fff7e9;border-color:#f4e4c7}.metric-chip.projected b{color:#9a681a}
+.label{display:inline-block;border-radius:999px;padding:4px 8px;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;background:#e5f5f1;color:#167263}
+.label.academic{background:#edf0ff;color:#475bb4}.label.prototype{background:#fff3df;color:#916018}
+.project-note{margin-top:12px;font-size:11px;color:#8793a3}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.fit{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}
+.fit b{display:block;color:var(--navy);font-size:14px;margin-bottom:6px}
+.fit p{font-size:12px;color:var(--muted);margin:0}
+.fit .match{font-size:10px;color:#167263;font-weight:900;text-transform:uppercase;letter-spacing:.08em;margin-bottom:7px}
+.skills{display:flex;flex-wrap:wrap;gap:9px}
+.skill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:12px;color:#40536b;font-weight:750}
+.timeline{display:grid;gap:0;max-width:850px}
+.tline{display:grid;grid-template-columns:145px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tline time{font-size:11px;color:var(--blue);font-weight:900;text-transform:uppercase;letter-spacing:.07em}
+.tline b{color:var(--navy);display:block}.tline p{font-size:12px;color:var(--muted);margin:4px 0 0}
+.cta{background:var(--navy);border-radius:24px;padding:35px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:25px;margin-top:70px;position:relative;overflow:hidden}
+.cta:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:-100px;top:-180px;background:#27b6a522}
+.cta h2{color:#fff;margin:5px 0 8px;font-size:32px}.cta p{color:#c4d2e1;margin:0;font-size:13px}
+.cta .btn{position:relative;z-index:1;white-space:nowrap}
+footer{padding:25px 0;color:#8996a8;font-size:11px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+
+.skills-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}
+.skill-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+.skill-panel h3{margin:0 0 18px;color:var(--navy);font-size:18px}
+.skill-bar{margin:17px 0}
+.skill-bar>div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:7px}
+.skill-bar b{font-size:12px;color:#34475e}
+.skill-bar span{font-size:10px;color:#8290a1;text-align:right}
+.skill-bar i{display:block;height:9px;border-radius:20px;background:#e9eef5;overflow:hidden}
+.skill-bar em{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--teal))}
+.chart-note{font-size:10px;color:#8996a8;margin:18px 0 0}
+.tool-group{margin:18px 0}
+.tool-group>b{display:block;font-size:11px;color:#63748a;margin-bottom:9px;text-transform:uppercase;letter-spacing:.06em}
+
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.contact-detail{color:var(--muted);font-size:13px;text-decoration:none}.contact-detail:hover{text-decoration:underline}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding:55px 0 70px}.hero-panel{max-width:500px}.proof-strip{grid-template-columns:repeat(2,1fr)}.principles{grid-template-columns:repeat(2,1fr)}.fit-grid{grid-template-columns:repeat(2,1fr)}.skills-layout{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{width:min(100% - 28px,1140px)}.navlinks{gap:13px}.navlinks a{font-size:10px}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.hero{padding:48px 0 62px}.lead{font-size:16px}.proof-strip{gap:8px}.proof{padding:14px}.proof strong{font-size:24px}.project-grid,.split,.skills-layout{grid-template-columns:1fr}.principles{grid-template-columns:1fr 1fr}.fit-grid{grid-template-columns:1fr}.tline{grid-template-columns:95px 1fr;gap:12px}.cta{display:block;padding:27px}.cta .btn{margin-top:20px}.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.contact-detail{color:var(--muted);font-size:13px;text-decoration:none}.contact-detail:hover{text-decoration:underline}}
+@media print{.navlinks,.hero-actions,.cta .btn{display:none}.hero{padding:35px 0}.project,.panel,.proof{box-shadow:none;break-inside:avoid}body{background:#fff}}
+
+:root{--ink:#1c2430;--navy:#14233b;--blue:#1f4e79;--teal:#1f4e79;--muted:#5a6676;--paper:#fff;--line:#d9dee5;--radius:6px;--shadow:none}
+body{background:#fff;font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;font-size:16px}
+h1,h2,h3,.brand,.proof strong,.metric-chip b,.hero-panel .big{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em}
+header:before,header:after,.cta:after{display:none}
+.brand span{color:#9db8d6}
+.navlinks a{font-size:14px;font-weight:600;letter-spacing:0}
+.hero{padding:64px 0 72px}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.15}
+.eyebrow,.section-kicker,.project-top .index,.label,.project-body h4,.tool-group>b,.tline time,.fit .match{text-transform:none;letter-spacing:0;font-weight:600;font-size:14px}
+.eyebrow,.project-top .index{color:#9db8d6}
+.btn{border-radius:4px;font-size:14px;font-weight:600}
+.btn.primary,.btn.primary:hover{background:#fff;color:var(--navy);transform:none;box-shadow:none}
+.hero-panel{background:none;border:0;border-left:1px solid #ffffff30;border-radius:0;padding:0 0 0 32px}
+.hero-panel .big{font-size:30px;line-height:1.25;margin-top:8px}
+.hero-stat{font-size:14px}.hero-stat b{text-align:right;font-weight:600}
+.proof-strip{margin-top:0;gap:0;border-bottom:1px solid var(--line)}
+.proof{border:0;border-radius:0;padding:28px 20px 28px 0}
+.proof strong{font-size:34px}.proof span{font-size:14px;font-weight:400}
+section{padding-top:64px}
+h2{font-size:clamp(26px,3vw,34px)}
+.panel,.project,.skill-panel{border-radius:6px}
+.panel p,.project-body ul,.principle p,.tline p,.section-intro,.project-top p,.cta p{font-size:15px}
+.principles{gap:24px;margin-top:32px}
+.principle{background:none;border-radius:0;border-top:2px solid var(--navy);padding:14px 0 0}
+.project-top{background:none;color:var(--ink);border-top:3px solid var(--navy);padding-bottom:0}
+.project-top .index{color:var(--blue)}.project-top p{color:var(--muted)}
+.project-body{padding-top:8px}
+.metric-row{gap:28px;border-top:1px solid var(--line);padding-top:14px}
+.metric-chip,.metric-chip.projected{background:none;border:0;padding:0;min-width:0}
+.metric-chip b,.metric-chip.projected b{color:var(--navy)}.metric-chip span{font-size:13px;font-weight:400}
+.skills{gap:8px}.skill{border-radius:4px;font-size:14px;font-weight:400}
+.skill-panel ul{padding:0;margin:0;list-style:none}
+.skill-panel li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.skill-panel li span{color:var(--muted);font-size:14px;text-align:right}
+.tline{grid-template-columns:180px 1fr}
+.cta{border-radius:6px}.contact-detail,.contact-detail:hover{color:#dbe4ef}
+footer{font-size:13px}
+@media(max-width:850px){.hero-panel{border-left:0;border-top:1px solid #ffffff30;padding:24px 0 0}}
+@media(max-width:600px){.navlinks a{font-size:13px}.tline{grid-template-columns:1fr;gap:4px}}
+@media print{header{background:#fff;color:#000}.lead,.hero-panel p,.hero-stat,.hero-stat b,.hero-panel .big,.eyebrow,.brand{color:#000}}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+</style>
+</head>
+<body>
+<header id="top">
+ <div class="wrap">
+  <nav class="nav">
+   <div class="brand">Shouvik Das</div>
+   <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="hero">
+   <div>
+    <div class="eyebrow">Business transformation · Supply chain · Digital solutions</div>
+    <h1>Turning complex business problems into practical solutions.</h1>
+    <p class="lead">I’m Shouvik Das — an automotive product development professional with 5+ years of experience across customer requirements, supplier management, process improvement and cross-functional project delivery. I combine engineering context with business analysis and emerging digital tools to improve how work gets done.</p>
+    <div class="hero-actions">
+     <a class="btn primary" href="#projects">View projects</a>
+     <a class="btn ghost" href="mailto:shouvik.pgpex26@iimshillong.ac.in">Contact me</a>
+    </div>
+   </div>
+   <aside class="hero-panel">
+    <div class="eyebrow">My professional proposition</div>
+    <div class="big">Business and technology</div>
+    <p>Bridging operational realities, stakeholder needs and technology-enabled improvement.</p>
+    <div class="hero-stat"><span>Experience</span><b>5+ years</b></div>
+    <div class="hero-stat"><span>Education</span><b>Executive MBA · IIM Shillong</b></div>
+    <div class="hero-stat"><span>Core domains</span><b>Business transformation · Supply chain consulting · Process excellence · Digital transformation · Product development</b></div>
+   </aside>
+  </div>
+ </div>
+</header>
+<main>
+ <div class="wrap">
+  <div class="proof-strip">
+   <div class="proof"><strong>50+</strong><span>Components assessed for supply risk</span></div>
+   <div class="proof"><strong>30%</strong><span>Time saved · AI agent</span></div>
+   <div class="proof"><strong>20%</strong><span>RFQ team productivity improvement</span></div>
+   <div class="proof"><strong>€300K</strong><span>Projected RFQ savings contribution</span></div>
+  </div>
+
+  <section id="about">
+   
+   <h2>More than an engineering background.</h2>
+   <p class="section-intro">My experience sits at the intersection of product development, supply chain operations and business process transformation. I am comfortable understanding technical constraints, engaging stakeholders and translating problems into structured actions, measurable indicators and practical solutions.</p>
+   <div class="split">
+    <div class="panel">
+     <h3>What I bring to a transformation team</h3>
+     <p><b>Structured problem-solving:</b> break down ambiguous operational issues, establish a baseline, analyse root causes and prioritise improvement opportunities.</p><br>
+     <p><b>Business–technology translation:</b> convert customer and operational needs into requirements, workflows, deliverables and solution discussions with technical teams.</p><br>
+     <p><b>Execution discipline:</b> coordinate global cross-functional teams, manage milestones and dependencies, and support validation through delivery.</p>
+    </div>
+    <div class="panel">
+     <h3>My working style</h3>
+     <p><b>Evidence-led:</b> use operational KPIs, data analysis and dashboards to make issues visible and support decisions.</p><br>
+     <p><b>Collaborative:</b> align engineering, procurement, quality, suppliers and customer stakeholders around clear outcomes.</p><br>
+     <p><b>Technology curious:</b> explore AI, RAG, RPA and low-code workflows where they solve a real business problem—not simply because the technology is new.</p>
+    </div>
+   </div>
+   <div class="principles">
+    <div class="principle"><b>Understand</b><p>Clarify the business need, users, constraints and expected outcomes.</p></div>
+    <div class="principle"><b>Analyse</b><p>Map the current process, inspect data and identify root causes.</p></div>
+    <div class="principle"><b>Design</b><p>Shape a feasible future workflow and evaluate technology options.</p></div>
+    <div class="principle"><b>Deliver</b><p>Coordinate stakeholders, track actions and measure business value.</p></div>
+   </div>
+  </section>
+
+  <section id="projects">
+   
+   <h2>Projects where I connected business needs with action.</h2>
+   <p class="section-intro">A selection of professional and academic projects demonstrating supply chain analysis, process redesign, digital enablement and business-case thinking.</p>
+   <div class="project-grid">
+    <article class="project">
+     <div class="project-top"><div class="index">AI agent creation</div><h3>Agentic AI automation of analytics</h3><p>A chat-based AI agent that answers questions from stored facts and analysis, and emails the answer to the user.</p></div>
+     <div class="project-body">
+      <h4>The problem</h4>
+      <ul><li>Finding an answer meant manually searching through stored analysis and facts, which took time.</li></ul>
+      <h4>What I built</h4>
+      <ul><li>Created an AI agent in n8n, connected to an OpenAI language model.</li><li>Added simple memory so the agent can retain conversation context.</li><li>Connected one Google Sheet as the source of facts, a second as a log of emails sent, and email as the output channel.</li></ul>
+      <h4>How it works</h4>
+      <ul><li>The user asks a question in the chatbot.</li><li>The agent reads the facts from Google Sheets and prepares an answer.</li><li>The answer is also sent by email, and a second sheet records which customer it was sent to.</li></ul>
+      <div class="metric-row"><div class="metric-chip"><b>−30%</b><span>Time spent finding answers</span></div><div class="metric-chip projected"><b>$200K</b><span>Projected savings</span></div></div>
+     </div>
+    </article>
+
+    <article class="project">
+     <div class="project-top"><div class="index">Supply chain resilience</div><h3>Nexperia supply crisis mitigation</h3><p>Assess component-level exposure, understand supplier performance and reduce supply dependencies to support production continuity.</p></div>
+     <div class="project-body">
+      <h4>What I worked on</h4>
+      <ul><li>Assessed supply risks across 50+ components using supplier OTD, OTIF, PPV, lead times and material availability.</li><li>Identified sourcing vulnerabilities, critical dependencies and potential disruption points.</li><li>Evaluated alternate suppliers and components against availability, feasibility and sourcing risks; supported mitigation planning.</li><li>Used SAP MM in procurement and inventory-related workflows.</li></ul>
+      <h4>How I approached the problem</h4>
+      <ul><li>Build a component and supplier view from procurement, delivery and inventory information.</li><li>Compare delivery reliability, cost variance, replenishment lead time and material availability.</li><li>Prioritise constrained or single-source parts for alternate-source assessment and follow-up.</li></ul>
+      <div class="metric-row"><div class="metric-chip"><b>50+</b><span>Components assessed</span></div><div class="metric-chip"><b>OTD · OTIF</b><span>Delivery KPIs</span></div><div class="metric-chip"><b>PPV</b><span>Price variance</span></div></div>
+     </div>
+    </article>
+
+    <article class="project">
+     <div class="project-top"><div class="index">Business process transformation</div><h3>RFQ process improvement & automation</h3><p>Diagnose process inefficiencies, assess automation opportunities and redesign workflows to improve RFQ team productivity.</p></div>
+     <div class="project-body">
+      <h4>What I worked on</h4>
+      <ul><li>Conducted AS-IS workflow assessments and process diagnostics to identify bottlenecks.</li><li>Performed cost-benefit analysis to evaluate automation potential and business value.</li><li>Identified RPA opportunities and designed TO-BE business process workflows.</li><li>Worked across customer RFQ requirements, technical constraints and cross-functional inputs.</li></ul>
+      <h4>Outcomes</h4>
+      <div class="metric-row"><div class="metric-chip"><b>+20%</b><span>RFQ productivity</span></div><div class="metric-chip projected"><b>€300K</b><span>Projected savings</span></div></div>
+     </div>
+    </article>
+
+    
+
+    <article class="project">
+     <div class="project-top"><div class="index">Strategy & sustainability</div><h3>Decathlon nearshoring & digital supply chain strategy</h3><p>Evaluate manufacturing location options and develop a supply chain strategy balancing cost, lead time, capacity and sustainability.</p></div>
+     <div class="project-body">
+      <h4>What I worked on</h4>
+      <ul><li>Evaluated 5+ manufacturing locations across Europe and North Africa.</li><li>Compared cost-benefit, lead-time, capacity and sustainability considerations.</li><li>Designed a digital supply chain strategy using AI forecasting, digital twins, RFID and automation concepts.</li></ul>
+      <div class="metric-row"><div class="metric-chip projected"><b>€8.2M</b><span>Projected annual savings</span></div><div class="metric-chip projected"><b>20.5%</b><span>Projected savings</span></div><div class="metric-chip projected"><b>29%</b><span>Lower CO₂ estimate</span></div><div class="metric-chip projected"><b>35–45%</b><span>Shorter replenishment lead time</span></div></div>
+     </div>
+    </article>
+   </div>
+  </section>
+
+
+  <section id="skills">
+   
+   <h2>Skills I bring to the table.</h2>
+   <p class="section-intro">A combination of structured problem solving, business process understanding, operational experience and practical digital tools.</p>
+   <div class="skills-layout">
+    <div class="skill-panel">
+     <h3>Core capabilities</h3>
+     <ul><li><b>Business analysis & requirements</b><span>Strong experience</span></li>
+     <li><b>Process mapping · AS-IS / TO-BE</b><span>Strong experience</span></li>
+     <li><b>Stakeholder & project management</b><span>Strong experience</span></li>
+     <li><b>Supply chain & supplier management</b><span>Strong experience</span></li>
+     <li><b>Data analysis & reporting</b><span>Practical experience</span></li>
+     <li><b>Digital workflow & AI-enabled solutions</b><span>Practical project experience</span></li><li><b>Generative AI</b><span>Practical experience</span></li><li><b>Excel, Word &amp; PowerPoint</b><span>Practical experience</span></li></ul>
+    </div>
+    <div class="skill-panel">
+     <h3>Tools & technologies</h3>
+     <div class="tool-group"><b>ERP, CRM & product lifecycle</b><div class="skills"><span class="skill">SAP MM</span><span class="skill">HubSpot CRM</span><span class="skill">WISE PLM</span></div></div>
+     <div class="tool-group"><b>Data & productivity</b><div class="skills"><span class="skill">Power BI</span><span class="skill">Power Query</span><span class="skill">Excel</span><span class="skill">Word</span><span class="skill">PowerPoint</span><span class="skill">Basic SQL</span><span class="skill">Basic DAX</span></div></div>
+     <div class="tool-group"><b>Process & delivery</b><div class="skills"><span class="skill">Jira</span><span class="skill">Confluence</span><span class="skill">UiPath BPMN</span><span class="skill">Power Automate</span></div></div>
+     <div class="tool-group"><b>AI & workflow automation</b><div class="skills"><span class="skill">RAG / LLM workflows</span><span class="skill">n8n</span><span class="skill">Generative AI</span><span class="skill">Prompt engineering</span></div></div>
+    </div>
+   </div>
+  </section>
+  <section id="journey">
+   
+   <h2>Engineering foundation. Business transformation direction.</h2>
+   <div class="timeline">
+    <div class="tline"><time>Feb 2021 – Mar 2026</time><div><b>Aumovio India Private Limited · Engineer</b><p>Automotive product development, customer requirements, RFQ-to-SOP execution, supplier management, sourcing, validation and process improvement. Formerly Continental Automotive Components.</p></div></div>
+    <div class="tline"><time>Apr 2026 – Ongoing</time><div><b>Indian Institute of Management Shillong · Executive MBA</b><p>Building business, strategy, analytics and management capabilities alongside professional experience.</p></div></div>
+    <div class="tline"><time>May 2026</time><div><b>IÉSEG School of Management, France · Global business programme</b><p>Worked on a Decathlon nearshoring and digital supply chain strategy case.</p></div></div>
+    <div class="tline"><time>Recognition</time><div><b>2022 R&D Innovation Award · Continental</b><p>Recognised for driving development of a low-cost smartphone-enabled Bluetooth solution for existing two-wheeler features.</p></div></div>
+   </div>
+  </section>
+
+  <div class="cta" id="contact">
+   <div><div class="eyebrow">Let’s talk about transformation</div><h2>Have a business problem to solve?</h2><p>I’d welcome a conversation about business analysis, supply chain transformation, process improvement or technology-enabled operations.</p></div>
+   <div class="contact-actions">
+    <a class="btn primary" href="mailto:shouvik.pgpex26@iimshillong.ac.in?subject=Opportunity%20to%20connect">Email me</a>
+    <a class="contact-detail" href="mailto:shouvik.pgpex26@iimshillong.ac.in">shouvik.pgpex26@iimshillong.ac.in</a>
+   </div>
+  </div>
+ </div>
+</main>
+<footer><div class="wrap"><span>© Shouvik Das · Professional portfolio</span><span>Projected figures are estimates.</span></div></footer>
+</body>
+</html>
